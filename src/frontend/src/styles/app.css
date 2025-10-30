@@ -1,0 +1,7 @@
+cat << 'EOF' > src/styles/app.css
+body {
+  font-family: Arial;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 20px;
+}
